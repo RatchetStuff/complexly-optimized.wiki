@@ -1,1 +1,1 @@
-Welcome to the complexly-optimized wiki!
+Welcome to the Complexly Optimized wiki!
