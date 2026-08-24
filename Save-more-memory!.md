@@ -7,9 +7,9 @@ Note: Slightly decreases performance, not only reducing memory usage. Be warned!
 - Consider stop-the-world Shenandoah GC if G1GC is not for you. Results may be better or worse.
 - Do not use ZGC! It is designed for fast garbage collection, not for efficiency.
 ### Arguments
-Your launcher should provide a field to paste the arguments. If you can't find it, consult your launcher for assistance. You can only use one garbage collector. Use your launcher's recommended/default arguments and add the arguments below:
+Your launcher should provide a field to paste the arguments. If you can't find it, consult your launcher for assistance. You can only use one garbage collector. Use your launchers recommended/default arguments and add the arguments below:
 #### Universal
-You can use this for any garbage collector.
+Usable for any garbage collector.
 ##### Java 25-26
 Enabled by default on versions 26.1 and above by Mojang. If it is overridden, or to make sure, add `-XX:+UseCompactObjectHeaders`
 #### G1GC-specific
