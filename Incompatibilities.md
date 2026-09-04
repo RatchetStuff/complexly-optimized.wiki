@@ -3,10 +3,9 @@
 Replace this with **Particle Core** when:
 - Experiencing problems (this is alpha software!)
 
-### C2ME
+### Concurrent Chunk Management Engine
 Remove this when:
 - Using mods that does invasive changes to chunk generation (e.g. Moonrise, Farlands mods)
-- Using mods that does not explicitly support it (e.g. Flashback)
 
 ### Krypton
 Remove this when:
@@ -28,12 +27,8 @@ Remove parts of the config when:
 - Experiencing Mixin problems (try disabling clearing of Mixin ClassInfo)
 - Experiencing resource issues (try disabling dynamic resources)
 
-### Very Many Players
-Remove this when:
-- Using mods that explicitly does not support it (e.g. Flashback)
-
 ## List of incompatibilities
 - VulkanMod (Gnetum)
 - e4mc (Krypton)
-- Farlands mods (C2ME)
+- Farlands mods (Concurrent Chunk Management Engine)
 - ViaFabricPlus (Krypton)
