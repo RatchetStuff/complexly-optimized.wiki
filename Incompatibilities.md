@@ -9,18 +9,13 @@ Remove this when:
 
 ### Krypton
 Remove this when:
-- Installing mods of:
-  - e4mc including derivatives
-  - ViaFabricPlus
-- Experiencing errors of networking
+- Experiencing errors of networking, especially in mods
 
 ### Gnetum
 Remove this when:
-- Using mods that improves HUD looks (e.g. AutoHUD or Smooth Scrolling)
-- Using mods that does invasive changes to rendering (e.g. VulkanMod)
+- Using mods that adds HUD animations
+- Using mods that does invasive changes to rendering
 - Experiencing problems (e.g. flickering, disappearing)
-
-Do not replace it with Exordium!
 
 ### ModernFix
 Remove parts of the config when:
