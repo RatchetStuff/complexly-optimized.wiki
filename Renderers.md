@@ -9,7 +9,7 @@ By default, the current renderer is **Sodium** on modern versions, **Nothirium**
 Note that you need Cleanroom loader for this.
 > Where do I get Celeritas?
 >
-> https://github.com/kappa-maintainer/Celeritas-auto-build/releases/latest
+> [Here](https://github.com/kappa-maintainer/Celeritas-auto-build/releases/latest), use `01-celeritas-forge-mc12.2-(version)-dev.jar`
 ### Mod List
 ```diff
 + Celeritas Leaf Culling
