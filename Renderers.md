@@ -7,9 +7,9 @@ By default, the current renderer is **Sodium** on modern versions, **Nothirium**
 ```
 ## Celeritas (vintage)
 Note that you need Cleanroom loader for this.
-> Q: Where do I get Celeritas?
+> Where do I get Celeritas?
 >
-> A: https://github.com/kappa-maintainer/Celeritas-auto-build/releases/latest
+> https://github.com/kappa-maintainer/Celeritas-auto-build/releases/latest
 ### Mod List
 ```diff
 + Celeritas Leaf Culling
