@@ -12,9 +12,8 @@ Note that you need Cleanroom loader for this.
 > A: https://github.com/kappa-maintainer/Celeritas-auto-build/releases/latest
 ### Mod List
 ```diff
-+ tr7zw's Entity Culling
 ! Nothirium -> Celeritas
-- Meldexun's Entity Culling
+! Meldexun's Entity Culling -> tr7zw's Entity Culling
 - RenderLib
 - Naughthirium
 ```
