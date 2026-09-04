@@ -1,4 +1,4 @@
-By default, the current mode is **Anarchy**. You may add/change modes by following the diff code blocks below. (`+` for additions, `!` for change, `-` for deletions). You may combine modes to achieve what you want.
+By default, the current mode is **Anarchy**. You may add/change modes by following the diff code blocks below. (`+` for additions, `!` for change, `-` for deletions). You may combine or partially add/change modes to achieve what you want.
 ## Lawful
 This mode has less mod incompatibilities.
 ### Mod List
@@ -45,15 +45,11 @@ From the [ModernFix wiki](https://github.com/embeddedt/ModernFix/wiki/1.20-Summa
 
 > `mixin.perf.deduplicate_location`: All versions, but disabled by default due to load time impact. Deduplicates resource location namespaces and paths. This saves RAM but also increases the cost of constructing a new ResourceLocation by quite a bit.
 ## Non-vanilla
-This mode adds non-vanilla optimizations.
+This mode adds non-vanilla optimizations without significantly reducing parity.
 ### Mod List
 ```diff
-+ AI Improvements
 + Footprint
 + Immersive Optimization
 + Let Me Despawn
 + TT20
 ```
-### Config
-#### AI Improvements
-Enable everything in the config.
