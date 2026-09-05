@@ -4,6 +4,7 @@ This mode has less mod incompatibilities.
 ### Mod List
 ```diff
 ! AsyncParticles -> Particle Core
+- BlazeSDL
 - Gnetum
 - Krypton
 ```
