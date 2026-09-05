@@ -3,6 +3,7 @@ The default renderer is **Sodium** on modern versions, **Nothirium** on vintage 
 ### Mod List
 ```diff
 ! Sodium -> VulkanMod
+- BlazeSDL
 - Gnetum
 ```
 ### Config
