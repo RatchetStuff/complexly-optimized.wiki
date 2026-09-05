@@ -1,4 +1,4 @@
-Building is currently exclusive to Unix systems (macOS, Linux)
+Building is exclusive to Unix systems (macOS, Linux).
 ## Prerequisites
 - Install [packwiz](https://nightly.link/packwiz/packwiz/workflows/go/main), then add to shell path.
 - Clone the repository: `git clone --branch <version> https://github.com/RatchetStuff/complexly-optimized.git ~/Documents/GitHub/complexly-optimized`. Replace `<version>` with the latest tag.
