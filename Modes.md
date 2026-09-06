@@ -12,7 +12,7 @@ This mode uses less memory at the cost of performance.
 ### Java
 For garbage collectors, Shenandoah generational mode (`-XX:+UseShenandoahGC -XX:ShenandoahGCMode=generational`) is generally recommended. Use G1GC (`-XX:+UseG1GC`) to save more, but with more frame stutters.
 
-For arguments, you should always use Compact Object Headers (`-XX:+UseCompactObjectHeaders`), which is only available on Java 25+, and is the default on Java 27.
+For arguments, you should always use CompactObjectHeaders (`-XX:+UseCompactObjectHeaders`), which is only available on Java 25+, and is the default on Java 27.
 ### Config
 #### Concurrent Chunk Management Engine
 Change the snippet located in `c2me.toml` in the `config` folder:
