@@ -1,5 +1,5 @@
 By default, the current mode is **Anarchy**. You may add/change modes by following the diff code blocks below. (`+` for additions, `!` for change, `-` for deletions). You may combine or partially add/change modes to achieve what you want.
-## Lawful
+## Core
 This mode has less mod incompatibilities.
 ### Mod List
 ```diff
