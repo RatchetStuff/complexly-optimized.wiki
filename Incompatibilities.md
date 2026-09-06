@@ -3,5 +3,5 @@
 ### Gnetum
 - VulkanMod
 ### Krypton
-- e4mc and its derivatives (e4all, e4steam)
+- e4mc (excl. e4steam)
 - ViaFabricPlus
