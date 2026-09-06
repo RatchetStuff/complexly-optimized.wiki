@@ -3,7 +3,6 @@ By default, the current mode is **Anarchy**. You may add/change modes by followi
 This mode has less mod incompatibilities.
 ### Mod List
 ```diff
-! AsyncParticles -> Particle Core
 - BlazeSDL
 - Gnetum
 - Krypton
