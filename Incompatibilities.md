@@ -1,7 +1,7 @@
 ### Concurrent Chunk Management Engine
-- Farlands
+- Farlands mods
 ### Gnetum
-- VulkanMod
+- **VulkanMod**
 ### Krypton
-- e4mc (excl. e4steam)
-- ViaFabricPlus
+- **e4mc** and its derivatives (excl. e4steam)
+- **ViaFabricPlus**
