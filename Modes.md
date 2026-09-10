@@ -3,9 +3,7 @@ The default mode bundled within the modpack is quite aggressive. You may add/cha
 This mode has less mod incompatibilities.
 ### Mod List
 ```diff
-- BlazeSDL
 - Gnetum
-- Krypton
 ```
 ## Memory
 This mode uses less memory at the cost of performance.
