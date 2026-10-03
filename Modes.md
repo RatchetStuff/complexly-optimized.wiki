@@ -3,7 +3,19 @@ The default mode bundled within the modpack is quite aggressive. You may add/cha
 This mode has less mod incompatibilities.
 ### Mod List
 ```diff
+! AsyncParticles -> Particle Core
 - Gnetum
+
+# Forge
+- Krypton Reno
+
+# Forge (1.20.1)
+- Brute Force Rendering Culling Revived
+```
+### Config
+#### modernfix-mixins.properties
+```properties
+mixin.perf.clear_mixin_classinfo=false
 ```
 ## Memory
 This mode uses less memory at the cost of performance.
