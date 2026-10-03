@@ -6,6 +6,9 @@ The default renderer is **Sodium** on modern versions, **Nothirium** on vintage 
 
 # 26.1 and below
 - Gnetum
+
+# May cause flickering issues on some systems
+- Dynamic FPS
 ```
 ## Celeritas (vintage)
 Note that you need Cleanroom loader for this.
