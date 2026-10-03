@@ -20,7 +20,7 @@ mixin.perf.clear_mixin_classinfo=false
 ## Memory
 This mode uses less memory at the cost of performance.
 ### Java
-For garbage collectors, Shenandoah generational mode (`-XX:+UseShenandoahGC -XX:ShenandoahGCMode=generational`) is generally recommended. Use G1GC (`-XX:+UseG1GC`) to save more, but with more frame stutters.
+For garbage collectors, Shenandoah generational mode (`-XX:+UseShenandoahGC -XX:ShenandoahGCMode=generational`) is generally recommended. Use G1GC (`-XX:+UseG1GC`) to save more, but with more frame stutters. **Do not use ZGC as it is not designed for memory-constrained setups.**
 
 For arguments, you should always use CompactObjectHeaders (`-XX:+UseCompactObjectHeaders`), which is only available on Java 25+, and is the default on Java 27.
 ### Config
