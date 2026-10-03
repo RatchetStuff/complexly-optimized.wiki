@@ -1,4 +1,4 @@
-The default mode bundled within the modpack is quite aggressive. You may add/change modes by following the diff code blocks below. (`+` for additions, `!` for change, `-` for deletions). You may combine or partially add/change modes to achieve what you want.
+The default mode bundled within the modpack is aggressive but good enough for most cases. You may add/change modes by following the diff code blocks below. (`+` for additions, `!` for change, `-` for deletions). You may combine or partially add/change modes to achieve what you want.
 ## Core
 This mode has less mod incompatibilities.
 ### Mod List
