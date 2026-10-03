@@ -4,6 +4,7 @@ This mode has less mod incompatibility.
 ### Mod List
 ```diff
 ! AsyncParticles -> Particle Core
+- Dynamic FPS
 - Gnetum
 
 # Forge
