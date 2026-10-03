@@ -3,11 +3,10 @@ The default renderer is **Sodium** on modern versions, **Nothirium** on vintage 
 ### Mod List
 ```diff
 ! Sodium -> VulkanMod
+
+# 26.1 and below
 - Gnetum
 ```
-### Config
-#### VulkanMod
-Set Chunk Culling to Aggressive.
 ## Celeritas (vintage)
 Note that you need Cleanroom loader for this.
 > Where do I get Celeritas?
