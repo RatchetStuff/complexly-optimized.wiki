@@ -1,9 +1,11 @@
 ### General
 - Use Linux as Windows' included drivers are usually the root cause of less performance.
-  - Use beginner-friendly distros if unfamiliar.
+  - Distros that use optimized packages (e.g. CachyOS) are recommended. Use beginner-friendly distros if unfamiliar.
+- Prioritize on improving frame consistency, not only throughput. 1% lows and micro-stutters make frame rates feel much lower than they actually are.
 
 ### Linux
-- Use Feral GameMode. Alternatives (e.g. Ananicy) are unable to tune Java without causing issues.
+- Use GameMode. Alternatives (e.g. Ananicy) are unable to tune Java without causing issues.
+- Try using a `sched-ext` scheduler, especially the ones that promote frame consistency (e.g. `scx_cosmos`). They may give better or worse performance, depending on your hardware.
 
 ### Java
 - Use the latest Java version as it has the latest bug fixes and arguments. If you play on an older version that doesn't support it, fall back to the nearest LTS, then the LTS before that. (e.g. `OpenJDK 27` -> `OpenJDK 25` -> `OpenJDK 21`)
