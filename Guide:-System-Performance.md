@@ -10,6 +10,10 @@
 #### CachyOS-specific
 - Install and use Java from the Arch repository, preferably packages optimized for the CPU architecture. Not only are they easier to update, they may also improve performance.
 
+### Windows
+- Use the latest Windows version as they usually include the latest drivers.
+- Debloat your installation by using `winget` and removing unnecessary packages from there. You may use third-party tools for this instead, however, like any other software, make sure that it is safe and reputable. Do not remove packages that are unknown to you, as doing so may cause problems.
+
 ### Java
 - Use the latest Java version as it has the latest bug fixes and arguments. If you play on an older version that doesn't support it, fall back to the nearest LTS, then the LTS before that. (e.g. `OpenJDK 27` -> `OpenJDK 25` -> `OpenJDK 21`)
   - On versions before 1.13, use Java 8 (e.g. `OpenJDK 8`) unless when playing on configurations that support it (e.g. Cleanroom).
