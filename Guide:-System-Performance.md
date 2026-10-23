@@ -7,6 +7,9 @@
 - Use GameMode. Alternatives (e.g. Ananicy) are unable to tune Java without causing issues.
 - Try using a `sched-ext` scheduler, especially the ones that promote frame consistency (e.g. `scx_cosmos`). They may give better or worse performance, depending on your hardware.
 
+#### CachyOS-specific
+- Install and use Java from the Arch repository, preferably packages optimized for the CPU architecture. Not only are they easier to update, they may also improve performance.
+
 ### Java
 - Use the latest Java version as it has the latest bug fixes and arguments. If you play on an older version that doesn't support it, fall back to the nearest LTS, then the LTS before that. (e.g. `OpenJDK 27` -> `OpenJDK 25` -> `OpenJDK 21`)
   - On versions before 1.13, use Java 8 (e.g. `OpenJDK 8`) unless when playing on configurations that support it (e.g. Cleanroom).
