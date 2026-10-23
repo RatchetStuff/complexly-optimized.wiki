@@ -1,7 +1,7 @@
 ### General
 - Use Linux as Windows' included drivers are usually the root cause of less performance.
   - Distros that use optimized packages (e.g. CachyOS) are recommended. Use beginner-friendly distros if unfamiliar.
-- Prioritize on improving frame consistency, not only throughput. 1% lows and micro-stutters make frame rates feel much lower than they actually are.
+- Prioritize on improving frame consistency, not only throughput. Bad 1% lows and micro-stutters make frame rates feel much lower than they actually are.
 
 ### Linux
 - Use GameMode. Alternatives (e.g. Ananicy) are unable to tune Java without causing issues.
