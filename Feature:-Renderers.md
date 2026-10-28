@@ -1,4 +1,4 @@
-The default renderer is **Sodium** on modern versions, **Nothirium** on vintage (1.12). You may change to other renderers by following the diff code blocks below. (`+` for additions, `!` for change, `-` for deletions). You cannot combine renderers.
+The default renderer is **Sodium** (or **Embeddium**) on modern versions, **Nothirium** on vintage (1.12), **Beddium** + **FalseTweaks** on archaic (1.7). You may change to other renderers by following the diff code blocks below. (`+` for additions, `!` for change, `-` for deletions). You cannot combine renderers.
 ## VulkanMod (modern)
 ### Mod List
 ```diff
